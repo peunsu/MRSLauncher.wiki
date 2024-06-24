@@ -6,7 +6,7 @@
 
 <p align="center">MRS 런처 사용자를 위한 도움을 제공합니다.</p>
 
-## Wiki Contents
+## 목차
 
 * [다운로드 및 설치](../wiki/Download-and-Install)
 * [모드 관리](../wiki/Mod-Management)
