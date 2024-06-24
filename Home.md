@@ -2,7 +2,7 @@
 
 <h1 align="center">MRS Launcher Wiki</h1>
 
-<p align="center">MRS 런처 사용자를 위한 도움을 제공합니다.</p>
+<p align="center">MRS 런처 사용자를 위한 도움말을 제공해드려요.</p>
 
 <h3 align="center">본 위키의 내용은 <a href="https://github.com/dscalzi/HeliosLauncher">Helios Launcher</a> 위키의 번역본입니다.</h3>
 
