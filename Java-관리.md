@@ -27,13 +27,21 @@
 
 런처에서 제공하는 방법 대신 직접 Java를 설치하려면 아래 방법을 따르세요.
 
-* Java 8 x64 다운로드
+* Java 8 x64 다운로드 (마인크래프트 버전 1.16.5 이하)
   * Windows/macOS
-     * [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)에서 다운로드
+     * [Oracle](https://www.oracle.com/java/technologies/downloads/#java8)에서 다운로드
      * Windows: Windows x64 (`jre-8uVERSION-windows-x64.exe`)
      * macOS: Mac OS X x64	(`jre-8uVERSION-macosx-x64.dmg`)
   * Linux:
     * OpenJDK (권장): `$ sudo apt-get install openjdk-8-jre`
+    * Oracle: [Instructions](https://java.com/en/download/help/linux_x64_install.xml)
+* Java 17 x64 다운로드 (마인크래프트 버전 1.17 이상)
+  * Windows/macOS
+     * [Oracle](https://www.oracle.com/java/technologies/downloads/#java17)에서 다운로드
+     * Windows: Windows x64 (`jdk-17_windows-x64_bin.exe`)
+     * macOS: Mac OS X x64	(`jdk-17_macos-x64_bin.dmg`)
+  * Linux:
+    * OpenJDK (권장): `$ sudo apt-get install openjdk-17-jdk`
     * Oracle: [Instructions](https://java.com/en/download/help/linux_x64_install.xml)
 * 프로그램 화면의 지시에 따르세요.
 * 게임을 재실행하면 런처가 설치된 자바를 자동으로 탐색해요. 자동으로 자바가 감지되지 않는다면 직접 자바 실행 파일을 설정하세요.
