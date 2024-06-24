@@ -11,7 +11,7 @@
 * [**모드 관리**](https://github.com/peunsu/MRSLauncher/wiki/%EB%AA%A8%EB%93%9C-%EA%B4%80%EB%A6%AC)
   * [빌트인(built-in) 모드](https://github.com/peunsu/MRSLauncher/wiki/%EB%AA%A8%EB%93%9C-%EA%B4%80%EB%A6%AC#%EB%B9%8C%ED%8A%B8%EC%9D%B8built-in-%EB%AA%A8%EB%93%9C)
   * [사용자 추가 모드](https://github.com/peunsu/MRSLauncher/wiki/%EB%AA%A8%EB%93%9C-%EA%B4%80%EB%A6%AC#%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%B6%94%EA%B0%80-%EB%AA%A8%EB%93%9C)
-  * [쉐이더팩](https://github.com/peunsu/MRSLauncher/wiki#%EB%9F%B0%EC%B2%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%8F%B4%EB%8D%94)
+  * [쉐이더팩](https://github.com/peunsu/MRSLauncher/wiki/%EB%AA%A8%EB%93%9C-%EA%B4%80%EB%A6%AC#%EC%89%90%EC%9D%B4%EB%8D%94%ED%8C%A9)
 * [**Java 관리**](https://github.com/peunsu/MRSLauncher/wiki/Java-%EA%B4%80%EB%A6%AC)
   * [Java 자동 설치](https://github.com/peunsu/MRSLauncher/wiki/Java-%EA%B4%80%EB%A6%AC#java-%EC%9E%90%EB%8F%99-%EC%84%A4%EC%B9%98)
   * [Java 수동 설치](https://github.com/peunsu/MRSLauncher/wiki/Java-%EA%B4%80%EB%A6%AC#java-%EC%88%98%EB%8F%99-%EC%84%A4%EC%B9%98)
