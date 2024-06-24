@@ -8,10 +8,10 @@
 
 ## 위키 목차
 
-* [다운로드 및 설치](../wiki/Download-and-Install)
-* [모드 관리](../wiki/Mod-Management)
-* [Java 관리](../wiki/Java-Management)
-* [자동 업데이트](../wiki/Auto-Updates)
+* [다운로드 및 설치](../wiki/다운로드-및-설치)
+* [모드 관리](../wiki/모드-관리)
+* [Java 관리](../wiki/Java-관리)
+* [자동 업데이트](../wiki/자동-업데이트)
 
 ## 왜 커스텀 런처를 사용해야 하나요?
 
