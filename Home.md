@@ -2,7 +2,7 @@
 
 <h1 align="center">MRS Launcher Wiki</h1>
 
-[<h3 align="center">Forked from Helios Launcher</h3>](https://github.com/dscalzi/HeliosLauncher)
+<h3 align="center">Forked from <a href="https://github.com/dscalzi/HeliosLauncher">Helios Launcher</a></h3>
 
 <p align="center">MRS 런처 사용자를 위한 도움을 제공합니다.</p>
 
