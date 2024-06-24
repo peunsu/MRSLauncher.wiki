@@ -1,6 +1,6 @@
 # Contents
 * [**Home**](https://github.com/peunsu/MRSLauncher/wiki)
-  * [왜 커스텀 런처를 사용해야 하나요?](https://github.com/dscalzi/HeliosLauncher/wiki#why-a-custom-launcher)
+  * [왜 커스텀 런처를 사용해야 하나요?](https://github.com/peunsu/MRSLauncher/wiki#%EB%9F%B0%EC%B2%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%8F%B4%EB%8D%94)
   * [런처 데이터 폴더](https://github.com/peunsu/MRSLauncher/wiki#%EB%9F%B0%EC%B2%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%8F%B4%EB%8D%94)
 * [**다운로드 및 설치**](https://github.com/peunsu/MRSLauncher/wiki/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%EB%B0%8F-%EC%84%A4%EC%B9%98)
   * [다운로드](https://github.com/peunsu/MRSLauncher/wiki/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%EB%B0%8F-%EC%84%A4%EC%B9%98#%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
