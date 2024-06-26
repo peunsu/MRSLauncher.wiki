@@ -34,7 +34,7 @@
      * macOS: Mac OS X x64	(`jre-8uVERSION-macosx-x64.dmg`)
   * Linux:
     * OpenJDK (권장): `$ sudo apt-get install openjdk-8-jre`
-    * Oracle: [Instructions](https://java.com/en/download/help/linux_x64_install.xml)
+    * Oracle: [설명서](https://java.com/en/download/help/linux_x64_install.xml)
 * Java 17 x64 다운로드 (마인크래프트 버전 1.17 이상)
   * Windows/macOS
      * [Oracle](https://www.oracle.com/java/technologies/downloads/#java17)에서 다운로드
@@ -42,7 +42,7 @@
      * macOS: Mac OS X x64	(`jdk-17_macos-x64_bin.dmg`)
   * Linux:
     * OpenJDK (권장): `$ sudo apt-get install openjdk-17-jdk`
-    * Oracle: [Instructions](https://java.com/en/download/help/linux_x64_install.xml)
+    * Oracle: [설명서](https://java.com/en/download/help/linux_x64_install.xml)
 * 프로그램 화면의 지시에 따르세요.
 * 게임을 재실행하면 런처가 설치된 자바를 자동으로 탐색해요. 자동으로 자바가 감지되지 않는다면 직접 자바 실행 파일을 설정하세요.
 
@@ -95,5 +95,7 @@ RAM 할당량은 슬라이더를 원하는 값으로 이동하여 쉽게 조절�
 <img src="https://i.imgur.com/vO2eWku.png" width="75%" height="75%" alt="JVM Arguments">
 
 사용 가능한 인수:
-* [Windows](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/java.html)
-* [macOS/Linux](https://docs.oracle.com/javase/8/docs/technotes/tools/unix/java.html)
+* Java 8
+  * [Windows](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/java.html)
+  * [macOS/Linux](https://docs.oracle.com/javase/8/docs/technotes/tools/unix/java.html)
+* [Java 17](https://docs.oracle.com/en/java/javase/17/docs/specs/man/java.html#extra-options-for-java)
