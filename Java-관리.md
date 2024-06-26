@@ -4,7 +4,7 @@
 
 <p align="center">Java 실행 파일, RAM 할당량, JVM 인수 설정을 커스터마이징하세요.</p>
 
-<p align="center"><img src="https://i.imgur.com/lKIApi9.png" alt="Java Settings"></p>
+<p align="center"><img src="https://i.imgur.com/PdYRW0c.png" alt="Java Settings"></p>
 <p align="center"><em>Java 관리 화면. 설정 메뉴에서 들어갈 수 있어요.</em></p>
 
 ---
@@ -56,7 +56,7 @@
 
 RAM 할당량은 슬라이더를 원하는 값으로 이동하여 쉽게 조절할 수 있어요. 0.5GB 단위로 값을 조절할 수 있어요.
 
-<img src="https://i.imgur.com/jSskdiV.gif" width="75%" height="75%" alt="RAM Sliders">
+<img src="https://i.imgur.com/CysaWYV.gif" width="75%" height="75%" alt="RAM Sliders">
 
 #### 기술적 참고 사항
 * 최소 4GB의 RAM을 할당해야 원활하게 실행돼요.
@@ -84,7 +84,7 @@ RAM 할당량은 슬라이더를 원하는 값으로 이동하여 쉽게 조절�
   * Windows: `bin\javaw.exe`
   * macOS/Linux: `bin/java`
 
-<img src="https://i.imgur.com/t0j9iOp.png" width="75%" height="75%" alt="Java Executable">
+<img src="https://i.imgur.com/Su3CGWC.png" width="75%" height="75%" alt="Java Executable">
 
 ---
 
@@ -92,7 +92,7 @@ RAM 할당량은 슬라이더를 원하는 값으로 이동하여 쉽게 조절�
 
 고급 사용자를 위한 설정이예요. 여기에서는 `-Xmx` 또는 `-Xms` 인수를 사용하면 안돼요. 메모리 할당량은 위쪽의 슬라이더를 이용해서 조절하세요.
 
-<img src="https://i.imgur.com/vO2eWku.png" width="75%" height="75%" alt="JVM Arguments">
+<img src="https://i.imgur.com/Zyyh93O.png" width="75%" height="75%" alt="JVM Arguments">
 
 사용 가능한 인수:
 * Java 8
